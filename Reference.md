@@ -1,6 +1,6 @@
 ## CNN
 * [Visualizing parts of Convolutional Neural Networks using Keras and Cats](https://hackernoon.com/visualizing-parts-of-convolutional-neural-networks-using-keras-and-cats-5cc01b214e59)
-* [Day 07：撰寫第一支CNN 程式 -- 比較 『阿拉伯數字』辨識力](https://ithelp.ithome.com.tw/articles/10191924)
+* [以100張圖理解 Neural Network -- 觀念與實踐 系列](https://ithelp.ithome.com.tw/users/20001976/ironman/1395)
 
 
 ## Running Keras with TensorFlow and GPU on GCE
