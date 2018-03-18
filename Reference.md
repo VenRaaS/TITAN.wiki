@@ -1,4 +1,5 @@
 ## CNN
+* [ML Lecture 10: Convolutional Neural Network, 李宏毅](https://www.youtube.com/watch?v=FrKWiRv254g&index=9&list=PL-TdT_gCbUUsNvKC55Q0751SOj2ARYoB4&t=1999s)
 * [Visualizing parts of Convolutional Neural Networks using Keras and Cats](https://hackernoon.com/visualizing-parts-of-convolutional-neural-networks-using-keras-and-cats-5cc01b214e59)
 * [cs231 - Detection and Segmentation](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture11.pdf)
 
