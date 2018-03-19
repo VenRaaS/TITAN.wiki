@@ -4,6 +4,7 @@
 * [cs231n - Detection and Segmentation](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture11.pdf)
 
 ## General
+* [YouTube - 李宏毅ML](https://www.youtube.com/playlist?list=PL-TdT_gCbUUsNvKC55Q0751SOj2ARYoB4)
 * [以100張圖理解 Neural Network -- 觀念與實踐 系列](https://ithelp.ithome.com.tw/users/20001976/ironman/1395)
 * [CS231n - Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/syllabus.html)
 
