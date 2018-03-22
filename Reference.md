@@ -6,6 +6,7 @@
 ## CNN
 * [Day 10：CNN 應用 找出相似的照片](https://ithelp.ithome.com.tw/articles/10192389)
 * [ML Lecture 10: Convolutional Neural Network, 李宏毅](https://youtu.be/FrKWiRv254g)
+* [An Intuitive Explanation of Convolutional Neural Networks](https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/)
 * [Visualizing parts of Convolutional Neural Networks using Keras and Cats](https://hackernoon.com/visualizing-parts-of-convolutional-neural-networks-using-keras-and-cats-5cc01b214e59)
 * [Deep	Residual Networks, Kaiming He](https://icml.cc/2016/tutorials/icml2016_tutorial_deep_residual_networks_kaiminghe.pdf)
 
