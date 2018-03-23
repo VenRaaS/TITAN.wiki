@@ -15,10 +15,6 @@
 * [以100張圖理解 Neural Network](https://ithelp.ithome.com.tw/users/20001976/ironman/1395)
 * [CS231n - Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/syllabus.html)
 
-## Running Keras with TensorFlow and GPU on GCE
-* [Installing GPU drivers](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
-* [Miniconda](https://conda.io/miniconda.html)
-
 ## Miscellaneous
 * [fast way to calculate cosine similarity](https://stackoverflow.com/questions/17627219/whats-the-fastest-way-in-python-to-calculate-cosine-similarity-given-sparse-mat)
 * [The Modern History of Object Recognition](https://medium.com/@nikasa1889/the-modern-history-of-object-recognition-infographic-aea18517c318)
