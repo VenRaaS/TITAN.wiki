@@ -4,7 +4,7 @@
 ### Host on public IP
 Add the following commands in `.jupyter/jupyter_notebook_config.py`
 ```
-c.NotebookApp.ip = '*'                                                                                             
+c.NotebookApp.ip = '*'
 c.NotebookApp.open_browser = False
 ```
 
