@@ -1,4 +1,3 @@
-## Running Keras with TensorFlow and GPU on GCE
 ### Install [Miniconda](https://conda.io/miniconda.html)
 
 ### Host on public IP
