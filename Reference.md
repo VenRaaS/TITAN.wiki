@@ -1,6 +1,7 @@
 ## R-CNN
 * [A Brief History of CNNs in Image Segmentation: From R-CNN to Mask R-CNN
 ](https://blog.athelas.com/a-brief-history-of-cnns-in-image-segmentation-from-r-cnn-to-mask-r-cnn-34ea83205de4)
+* [Deep Learning for Object Detection: A Comprehensive Review](https://towardsdatascience.com/deep-learning-for-object-detection-a-comprehensive-review-73930816d8d9)
 * [cs231n - Detection and Segmentation](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture11.pdf)
 
 ## CNN
