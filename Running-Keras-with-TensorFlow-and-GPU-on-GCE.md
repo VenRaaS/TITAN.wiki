@@ -8,7 +8,7 @@ c.NotebookApp.open_browser = False
 ```
 
 ### Jupyter notebook
-* start notebook
-`jupyter notebook`
+* start notebook  
+  `jupyter notebook`
 
 ### [Install GPU drivers](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
