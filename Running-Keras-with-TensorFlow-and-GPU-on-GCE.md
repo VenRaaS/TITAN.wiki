@@ -7,9 +7,4 @@ c.NotebookApp.ip = '*'
 c.NotebookApp.open_browser = False
 ```
 
-### Install GPU drivers
-
-
-## Reference
-* [Installing GPU drivers](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
-* [Miniconda](https://conda.io/miniconda.html)
+### [Install GPU drivers](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
