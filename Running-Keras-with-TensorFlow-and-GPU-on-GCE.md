@@ -1,6 +1,6 @@
 ## Install [Miniconda](https://conda.io/miniconda.html)
 
-### Host on public IP
+### Host Jupyter Hotebook on public IP
 Add the following commands in `.jupyter/jupyter_notebook_config.py`
 ```
 c.NotebookApp.ip = '*'
