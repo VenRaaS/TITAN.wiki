@@ -14,3 +14,4 @@
 ## Perceptrons - the most simple neural network 
 ![](https://drive.google.com/uc?id=1bGzvnrjqjnkbRc53wDXaeWFRTjURDD6m)  
 [source](https://www.datacamp.com/community/tutorials/deep-learning-python)
+
