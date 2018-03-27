@@ -6,3 +6,5 @@
 
 ### LSVRC results
 * [2012](http://image-net.org/challenges/LSVRC/2012/results)
+
+### [Where have we been? Where are we going?](http://image-net.org/challenges/talks_2017/imagenet_ilsvrc2017_v1.0.pdf)
