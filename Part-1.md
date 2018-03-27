@@ -8,3 +8,4 @@
 * [2012](http://image-net.org/challenges/LSVRC/2012/results)
 
 ### [Where have we been? Where are we going?](http://image-net.org/challenges/talks_2017/imagenet_ilsvrc2017_v1.0.pdf)
+* [CVPR2017李飛飛總結8年ImageNet歷史，宣布挑戰賽最終歸於Kaggle](https://kknews.cc/news/6pqeavm.html)
