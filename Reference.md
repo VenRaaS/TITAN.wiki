@@ -10,6 +10,7 @@
 * [An Intuitive Explanation of Convolutional Neural Networks](https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/)
 * [Visualizing parts of Convolutional Neural Networks using Keras and Cats](https://hackernoon.com/visualizing-parts-of-convolutional-neural-networks-using-keras-and-cats-5cc01b214e59)
 * [Deep	Residual Networks, Kaiming He](https://icml.cc/2016/tutorials/icml2016_tutorial_deep_residual_networks_kaiminghe.pdf)
+* [Must-read Path-breaking Papers About Image Classification](https://blog.paralleldots.com/data-science/must-read-path-breaking-papers-about-image-classification/)
 
 ## General
 * [YouTube - 李宏毅ML](https://www.youtube.com/playlist?list=PL-TdT_gCbUUsNvKC55Q0751SOj2ARYoB4)
