@@ -9,3 +9,8 @@
 
 ### [Where have we been? Where are we going?](http://image-net.org/challenges/talks_2017/imagenet_ilsvrc2017_v1.0.pdf)
 * [CVPR2017李飛飛總結8年ImageNet歷史，宣布挑戰賽最終歸於Kaggle](https://kknews.cc/news/6pqeavm.html)
+
+
+## 
+![](https://drive.google.com/uc?id=1bGzvnrjqjnkbRc53wDXaeWFRTjURDD6m)  
+[source](https://www.datacamp.com/community/tutorials/deep-learning-python)
