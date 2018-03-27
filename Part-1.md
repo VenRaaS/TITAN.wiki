@@ -4,6 +4,8 @@
 ![Image Similarity](https://drive.google.com/uc?id=1reSShzmsPV8gYAMdzZ_VdcC6D8Lshp-P)
 [source](https://icml.cc/2016/tutorials/icml2016_tutorial_deep_residual_networks_kaiminghe.pdf)
 
+* [The 9 Deep Learning Papers You Need To Know About](https://adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html)
+
 ### LSVRC results
 * [2012](http://image-net.org/challenges/LSVRC/2012/results)
 
