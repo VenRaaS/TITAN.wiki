@@ -1,4 +1,4 @@
-### Install [Miniconda](https://conda.io/miniconda.html)
+## Install [Miniconda](https://conda.io/miniconda.html)
 
 ### Host on public IP
 Add the following commands in `.jupyter/jupyter_notebook_config.py`
@@ -12,3 +12,6 @@ c.NotebookApp.open_browser = False
   `jupyter notebook`
 
 ### [Install GPU drivers](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
+
+## Reference
+* [Conda general commands](https://conda.io/docs/commands.html#conda-general-commands)
