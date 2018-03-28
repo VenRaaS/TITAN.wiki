@@ -28,3 +28,4 @@
 * TODO .ipynb
 
 ## [Keras Applications](https://keras.io/applications/) - Pre-trained models from ILSVRC's champions
+### [Extract features with VGG166](https://keras.io/applications/#extract-features-with-vgg16)
