@@ -19,7 +19,9 @@
 [source](https://www.datacamp.com/community/tutorials/deep-learning-python)
 
 ### Keras
-* TODO .ipynb
+* [Running Keras with TensorFlow and GPU on GCE](https://github.com/VenRaaS/TITAN/wiki/Running-Keras-with-TensorFlow-and-GPU-on-GCE)
+
+### TODO .ipynb
 
 ## CNN
 * [ML Lecture 10: Convolutional Neural Network, 李宏毅](https://youtu.be/FrKWiRv254g)
