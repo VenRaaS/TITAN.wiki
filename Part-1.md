@@ -18,7 +18,7 @@
 ![](https://drive.google.com/uc?id=1bGzvnrjqjnkbRc53wDXaeWFRTjURDD6m)  
 [source](https://www.datacamp.com/community/tutorials/deep-learning-python)
 
-### Keras
+### [Keras](https://keras.io/)
 * [Running Keras with TensorFlow and GPU on GCE](https://github.com/VenRaaS/TITAN/wiki/Running-Keras-with-TensorFlow-and-GPU-on-GCE)
 
 ### TODO .ipynb
