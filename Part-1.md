@@ -1,7 +1,7 @@
 ## Objective
 
 ## Imagenet Large Scale Visual Recognition Challenge (ILSVRC)
-![Image Similarity](https://drive.google.com/uc?id=1reSShzmsPV8gYAMdzZ_VdcC6D8Lshp-P)
+![Image Similarity](https://drive.google.com/uc?id=1BVc3RG5WPNX-3iNp7FLdVFTxia2Jx4lV)
 [source](https://icml.cc/2016/tutorials/icml2016_tutorial_deep_residual_networks_kaiminghe.pdf)
 
 * [The 9 Deep Learning Papers You Need To Know About](https://adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html)
