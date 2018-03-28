@@ -5,10 +5,9 @@
 [source](https://icml.cc/2016/tutorials/icml2016_tutorial_deep_residual_networks_kaiminghe.pdf)
 
 ### [The 9 Deep Learning Papers You Need To Know About](https://adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html)
-* 2012
-```
-2012 marked the first year where a CNN was used to achieve a top 5 test error rate of 15.4% (Top 5 error is the rate at which, given an image, the model does not output the correct label with its top 5 predictions). The next best entry achieved an error of 26.2%, which was an astounding improvement that pretty much shocked the computer vision community. Safe to say, CNNs became household names in the competition from then on out.
-```
+* 2012  
+  2012 marked the first year where a CNN was used to achieve a top 5 test error rate of 15.4% (Top 5 error is the rate at which, given an image, the model does not output the correct label with its top 5 predictions). The next best entry achieved an error of 26.2%, which was an astounding improvement that pretty much shocked the computer vision community. Safe to say, CNNs became household names in the competition from then on out.
+
 
 ### LSVRC results
 * [2012](http://image-net.org/challenges/LSVRC/2012/results) [2013](http://image-net.org/challenges/LSVRC/2013/results) [2014](http://image-net.org/challenges/LSVRC/2014/results) [2015](http://image-net.org/challenges/LSVRC/2015/results) [2016](http://image-net.org/challenges/LSVRC/2016/results)
