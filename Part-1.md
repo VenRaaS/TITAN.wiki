@@ -14,7 +14,7 @@
 
 * 2016 China
 
-### LSVRC results
+### ILSVRC results
 * [2012](http://image-net.org/challenges/LSVRC/2012/results) [2013](http://image-net.org/challenges/LSVRC/2013/results) [2014](http://image-net.org/challenges/LSVRC/2014/results) [2015](http://image-net.org/challenges/LSVRC/2015/results) [2016](http://image-net.org/challenges/LSVRC/2016/results) [2017](http://image-net.org/challenges/LSVRC/2017/results)
 
 ### [Where have we been? Where are we going?](http://image-net.org/challenges/talks_2017/imagenet_ilsvrc2017_v1.0.pdf)
