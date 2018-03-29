@@ -18,3 +18,4 @@ c.NotebookApp.open_browser = False
 
 ## Reference
 * [Conda general commands](https://conda.io/docs/commands.html#conda-general-commands)
+* [Python Numpy Tutorial](http://cs231n.github.io/python-numpy-tutorial/)
