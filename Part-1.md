@@ -12,7 +12,7 @@
 
 * 2015 Microsoft Research Asia came up with a **152 layer network architecture** - ResNet. ResNet won ILSVRC 2015 with an incredible **error rate of 3.6%**. (Depending on their skill and expertise, humans generally hover around a 5-10% error rate.)
 
-* 2016, 2017 - Who dominance in the last two years of the competition? China
+* 2016, 2017 - China's dominance in the last two competitions.
 
 ### ILSVRC results
 * [2012](http://image-net.org/challenges/LSVRC/2012/results) [2013](http://image-net.org/challenges/LSVRC/2013/results) [2014](http://image-net.org/challenges/LSVRC/2014/results) [2015](http://image-net.org/challenges/LSVRC/2015/results) [2016](http://image-net.org/challenges/LSVRC/2016/results) [2017](http://image-net.org/challenges/LSVRC/2017/results)
