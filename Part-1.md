@@ -1,7 +1,13 @@
 ## Objective
 
+
 ## [Imagenet Large Scale Visual Recognition Challenge (ILSVRC)](http://www.image-net.org/challenges/LSVRC/)
-![Image Similarity](https://drive.google.com/uc?id=1BVc3RG5WPNX-3iNp7FLdVFTxia2Jx4lV)
+![](http://karpathy.github.io/assets/cnntsne.jpeg)
+
+[source](http://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/)
+
+![](https://drive.google.com/uc?id=1BVc3RG5WPNX-3iNp7FLdVFTxia2Jx4lV)
+
 [source](https://icml.cc/2016/tutorials/icml2016_tutorial_deep_residual_networks_kaiminghe.pdf)
 
 ### [The 9 Deep Learning Papers You Need To Know About](https://adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html)
