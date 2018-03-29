@@ -5,7 +5,8 @@
 [source](https://icml.cc/2016/tutorials/icml2016_tutorial_deep_residual_networks_kaiminghe.pdf)
 
 ### [The 9 Deep Learning Papers You Need To Know About](https://adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html)
-* 2012 marked the **first year where a CNN was used to achieve a top 5 test error rate of 15.4%** (Top 5 error is the rate at which, given an image, the model does not output the correct label with its top 5 predictions). The next best entry achieved an error of 26.2%.
+
+* 2012 marked the **first year where a CNN was used to achieve a top 5 test error rate of 15.4%** (Top 5 error is the rate at which, given an image, the model does not output the correct label with its top 5 predictions). The next best entry achieved an error of 26.2%. <img src="https://drive.google.com/uc?id=1cVYxrn-AHugAv01sR0NFyzlFaMsvRkZo" height="20" />
 
 * 2014 VGG Net which is a 19 layer CNN and created by Karen Simonyan and Andrew Zisserman of the University of Oxford. VGG Net is one of the most influential papers that CNN to have a deep network of layers in order for this hierarchical representation of visual data to work. Keep it deep. Keep it simple.
 
