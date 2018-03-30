@@ -38,6 +38,9 @@
 ### TODO .ipynb
 
 ## CNN - Convolutional Neural Networks
+![](https://upload.wikimedia.org/wikipedia/commons/6/63/Typical_cnn.png)
+[source](https://en.wikipedia.org/wiki/Convolutional_neural_network)
+
 * [ML Lecture 10: Convolutional Neural Network, 李宏毅](https://youtu.be/FrKWiRv254g)
 * TODO .ipynb
 
