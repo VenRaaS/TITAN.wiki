@@ -27,7 +27,6 @@
 * [CVPR2017李飛飛總結8年ImageNet歷史，宣布挑戰賽最終歸於Kaggle](https://kknews.cc/news/6pqeavm.html)
 * [ImageNet 競賽 2017 是最後一屆，WebVision 競賽或接棒](https://kknews.cc/tech/maep2vz.html)
 
-
 ## Perceptrons - the most simple neural network 
 ![](https://drive.google.com/uc?id=1bGzvnrjqjnkbRc53wDXaeWFRTjURDD6m)  
 [source](https://www.datacamp.com/community/tutorials/deep-learning-python)
@@ -54,6 +53,9 @@
 ### [Extract features with VGG166](https://keras.io/applications/#extract-features-with-vgg16)
 ![](https://blog.keras.io/img/imgclf/vgg16_original.png)
 [source](https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html)
+
+### Demo
+* [cnn_vgg16_sim_image](https://github.com/VenRaaS/TITAN/blob/master/tutorial/cnn_vgg16_sim_image.ipynb)
 
 ### [Standing on the shoulders of giants](http://p.migdal.pl/2017/04/30/teaching-deep-learning.html#standing-on-the-shoulders-of-giants)
 
