@@ -55,7 +55,7 @@
 * [cnn_mnist.ipynb](https://github.com/VenRaaS/TITAN/blob/master/tutorial/cnn_mnist.ipynb)
 
 ### Image recognition - traditional vs. deep learning
-![](https://drive.google.com/open?id=1L0QJsXPKXJUQgKIn3gVBicE9QIe6fpSv)
+![](https://drive.google.com/uc?id=1L0QJsXPKXJUQgKIn3gVBicE9QIe6fpSv)
 [source](https://icml.cc/2016/tutorials/icml2016_tutorial_deep_residual_networks_kaiminghe.pdf)
 
 ## Search for similar images
