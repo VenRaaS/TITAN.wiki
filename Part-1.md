@@ -50,6 +50,8 @@
 
 * [ML Lecture 10: Convolutional Neural Network, 李宏毅](https://youtu.be/FrKWiRv254g)
 
+![](https://ujwlkarn.files.wordpress.com/2016/08/giphy.gif?w=748)
+
 ### Demo
 * [cnn_mnist.ipynb](https://github.com/VenRaaS/TITAN/blob/master/tutorial/cnn_mnist.ipynb)
 
