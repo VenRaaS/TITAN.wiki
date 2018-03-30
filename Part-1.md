@@ -49,8 +49,7 @@
 [source](https://en.wikipedia.org/wiki/Convolutional_neural_network)
 
 * [ML Lecture 10: Convolutional Neural Network, 李宏毅](https://youtu.be/FrKWiRv254g)
-
-![](https://ujwlkarn.files.wordpress.com/2016/08/giphy.gif?w=748)
+* [The Convolution Operation](https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/)
 
 ### Demo
 * [cnn_mnist.ipynb](https://github.com/VenRaaS/TITAN/blob/master/tutorial/cnn_mnist.ipynb)
