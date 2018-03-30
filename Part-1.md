@@ -1,7 +1,7 @@
 ## TOC
 * [Objective](#objective)
-* [Perceptrons](#perceptrons)
-* [CNN - Convolutional Neural Networks](#cnn---convolutional-neural-networks)
+* [Perceptrons](#perceptrons---the-most-simple-neural-network)
+* [CNN](#cnn---convolutional-neural-networks)
 * [Search for similar images](#search-for-similar-images)
 ---
 ## Objective
