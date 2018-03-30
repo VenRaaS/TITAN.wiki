@@ -44,6 +44,8 @@
 ## Search for similar images
 ### [Keras Applications](https://keras.io/applications/) - Pre-trained models from ILSVRC's champions
 ### [Extract features with VGG166](https://keras.io/applications/#extract-features-with-vgg16)
+![](https://blog.keras.io/img/imgclf/vgg16_original.png)
+
 ### [Standing on the shoulders of giants](http://p.migdal.pl/2017/04/30/teaching-deep-learning.html#standing-on-the-shoulders-of-giants)
 
 ![](https://drive.google.com/uc?id=1njQoFABUK3QKj7pezSlSF63Ga4ZzNnE8)
