@@ -44,7 +44,9 @@
 [source](https://en.wikipedia.org/wiki/Convolutional_neural_network)
 
 * [ML Lecture 10: Convolutional Neural Network, 李宏毅](https://youtu.be/FrKWiRv254g)
-* TODO .ipynb
+
+### Demo
+* [cnn_mnist.ipynb](https://github.com/VenRaaS/TITAN/blob/master/tutorial/cnn_mnist.ipynb)
 
 ## Search for similar images
 ### [Keras Applications](https://keras.io/applications/) - Pre-trained models from ILSVRC's champions
