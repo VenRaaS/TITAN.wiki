@@ -35,7 +35,9 @@
 ### [Keras](https://keras.io/)
 * [Running Keras with TensorFlow and GPU on GCE](https://github.com/VenRaaS/TITAN/wiki/Running-Keras-with-TensorFlow-and-GPU-on-GCE)
 
-### TODO .ipynb
+### Demo
+* [nn_perceptrons](https://github.com/VenRaaS/TITAN/blob/master/tutorial/nn_perceptrons.ipynb)
+* [dnn_mnist](https://github.com/VenRaaS/TITAN/blob/master/tutorial/dnn_mnist.ipynb)
 
 ## CNN - Convolutional Neural Networks
 ![](https://upload.wikimedia.org/wikipedia/commons/6/63/Typical_cnn.png)
