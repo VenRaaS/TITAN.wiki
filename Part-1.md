@@ -65,6 +65,8 @@
 ![](https://blog.keras.io/img/imgclf/vgg16_original.png)  
 [source](https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html)
 
+* [vgg16.py, keras](https://github.com/keras-team/keras/blob/master/keras/applications/vgg16.py)
+
 ### Demo
 * [cnn_vgg16_sim_image](https://github.com/VenRaaS/TITAN/blob/master/tutorial/cnn_vgg16_sim_image.ipynb)
 
