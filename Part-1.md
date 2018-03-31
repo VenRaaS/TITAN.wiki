@@ -49,7 +49,7 @@
 ![](https://static.wixstatic.com/media/3c6d20_d485f152a74b4df8b3d4b0bf4484196e~mv2.png/v1/fill/w_648,h_381,al_c,lg_1/3c6d20_d485f152a74b4df8b3d4b0bf4484196e~mv2.png)  
 [source, Image Classifier using VGG16 Model](https://www.techkingdom.org/single-post/2017/11/07/Machine-Learning-with-Python-Image-Classifier-using-VGG16-Model---Coming-Soon)
 
-* [ML Lecture 10: Convolutional Neural Network, 李宏毅](https://youtu.be/FrKWiRv254g)
+* [ML Lecture 10: Convolutional Neural Network, 李宏毅](http://speech.ee.ntu.edu.tw/~tlkagk/courses/ML_2017/Lecture/CNN.pdf)
 * [The Convolution Operation](https://ujjwalkarn.me/2016/08/11/intuitive-explanation-convnets/)
 
 ### Demo
