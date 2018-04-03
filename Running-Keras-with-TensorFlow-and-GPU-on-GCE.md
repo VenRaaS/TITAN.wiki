@@ -1,4 +1,4 @@
-## Why GPU?
+## Why GPU
 <img src="https://blogs.nvidia.com/wp-content/uploads/2009/12/6a00d834515fca69e201287663224d970c.jpg" width="500" />
 
 [source](https://blogs.nvidia.com/blog/2009/12/16/whats-the-difference-between-a-cpu-and-a-gpu/)
