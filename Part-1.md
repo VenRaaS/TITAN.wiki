@@ -1,7 +1,7 @@
 ## TOC
 * [Objective](#objective)
 * [ILSVRC](#imagenet-large-scale-visual-recognition-challenge-ilsvrc)
- * [The milestones you need to know](#The-9-Deep-Learning-Papers-You-Need-To-Know-About.html)
+  * [The milestones you need to know](#the-9-deep-learning-papers-you-need-to-know-about)
 * [Perceptrons](#perceptrons---the-most-simple-neural-network)
 * [CNN](#cnn---convolutional-neural-networks)
 * [Search for similar images](#search-for-similar-images)
