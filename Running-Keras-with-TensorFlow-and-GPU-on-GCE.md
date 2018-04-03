@@ -14,7 +14,7 @@ c.NotebookApp.open_browser = False
 ### start notebook  
   `jupyter notebook`
 
-## [Install GPU drivers](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
+## [Install GPU drivers - CUDA](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
 
 ## Reference
 * [Conda general commands](https://conda.io/docs/commands.html#conda-general-commands)
