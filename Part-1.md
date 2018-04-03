@@ -2,6 +2,7 @@
 * [Objective](#objective)
 * [ILSVRC](#imagenet-large-scale-visual-recognition-challenge-ilsvrc)
   * [The milestones you need to know](#the-9-deep-learning-papers-you-need-to-know-about)
+  * [ILSVRC results](#ilsvrc-results)
 * [Perceptrons](#perceptrons---the-most-simple-neural-network)
 * [CNN](#cnn---convolutional-neural-networks)
 * [Search for similar images](#search-for-similar-images)
