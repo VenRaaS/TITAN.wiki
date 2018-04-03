@@ -6,6 +6,7 @@
   * [Where have we been? Where are we going?](#where-have-we-been-where-are-we-going)
 * [Perceptrons](#perceptrons---the-most-simple-neural-network)
 * [CNN](#cnn---convolutional-neural-networks)
+  * [](#image-recognition---tradition-vs-deep-learning)
 * [Search for similar images](#search-for-similar-images)
 ---
 ## Objective
