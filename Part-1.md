@@ -19,13 +19,13 @@
 
 ### [The 9 Deep Learning Papers You Need To Know About](https://adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html)
 
-* 2012 marked the **first year where a CNN was used to achieve a top 5 test error rate of 15.4%** (Top 5 error is the rate at which, given an image, the model does not output the correct label with its top 5 predictions). *The next best entry achieved an error of 26.2%.* <img src="https://image.slidesharecdn.com/neuralnetworksanddeeplearning-160523043943/95/neural-networks-and-deep-learning-17-638.jpg?cb=1463978461" height="22" />
+* 2012 marked the **first year where a CNN was used to achieve a top 5 test error rate of 15.4%** (Top 5 error is the rate at which, given an image, the model does not output the correct label with its top 5 predictions). **The next best entry achieved an error of 26.2%.** <img src="https://image.slidesharecdn.com/neuralnetworksanddeeplearning-160523043943/95/neural-networks-and-deep-learning-17-638.jpg?cb=1463978461" height="22" />
 
 * 2014 VGG Net which is a 19 layer CNN and created by Karen Simonyan and Andrew Zisserman of the University of Oxford. VGG Net is one of the most influential papers that CNN to have a deep network of layers in order for this hierarchical representation of visual data to work. Keep it deep. Keep it simple.
 
 * 2015 Microsoft Research Asia came up with a **152 layer network architecture** - ResNet. ResNet won ILSVRC 2015 with an incredible **error rate of 3.6%**. (Depending on their skill and expertise, humans generally hover around a 5-10% error rate.)
 
-* 2016, 2017 - China's dominance in the last two competitions.
+* 2016, 2017 - China's dominance in the two competitions.
 
 ### ILSVRC results
 * [2012](http://image-net.org/challenges/LSVRC/2012/results) [2013](http://image-net.org/challenges/LSVRC/2013/results) [2014](http://image-net.org/challenges/LSVRC/2014/results) [2015](http://image-net.org/challenges/LSVRC/2015/results) [2016](http://image-net.org/challenges/LSVRC/2016/results) [2017](http://image-net.org/challenges/LSVRC/2017/results)
