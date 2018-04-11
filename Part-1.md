@@ -37,6 +37,8 @@
 
 ### Startups from ILSVRC
 * [SenseTime](https://www.bloomberg.com/news/articles/2018-04-09/sensetime-snags-alibaba-funding-at-a-record-3-billion-valuation)
+* [Malong](https://www.malong.com/en/home](https://www.malong.com/en/home)
+* [DNNresearch](https://techcrunch.com/2013/03/12/google-scoops-up-neural-networks-startup-dnnresearch-to-boost-its-voice-and-image-search-tech/)
 
 ### [Where have we been? Where are we going?](http://image-net.org/challenges/talks_2017/imagenet_ilsvrc2017_v1.0.pdf)
 * [CVPR2017李飛飛總結8年ImageNet歷史，宣布挑戰賽最終歸於Kaggle](https://kknews.cc/news/6pqeavm.html)
