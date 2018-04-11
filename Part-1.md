@@ -11,8 +11,7 @@
 * Standing on the shoulders of giants
   * [CNN](#cnn---convolutional-neural-networks)
     * [Image recognition - tradition vs. deep learning](#image-recognition---tradition-vs-deep-learning)
-
-* [Search similar images](#search-similar-images)
+  * [Search similar images](#search-similar-images)
 ---
 ## Objective
 <img src="https://drive.google.com/uc?id=1789MWyOdNuVUyDlB5qjt5RJOrYBnh9DU" height="400" />
