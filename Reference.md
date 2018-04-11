@@ -22,7 +22,8 @@
 * [CS231n - Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/syllabus.html)
 * [Optimization: Stochastic Gradient Descent](http://cs231n.github.io/optimization-1/)
 * [Deep Learning](https://leonardoaraujosantos.gitbooks.io/artificial-inteligence/content/deep_learning.html)
-* [Machine learning coursera](https://www.youtube.com/playlist?list=PLZ9qNFMHZ-A4rycgrgOYma6zxF4BZGGPW)
+* [Machine learning, Andrew Ng](https://www.youtube.com/playlist?list=PLZ9qNFMHZ-A4rycgrgOYma6zxF4BZGGPW)
+* [Deep Learning, Andrew Ng](https://www.youtube.com/playlist?list=PLBAGcD3siRDguyYYzhVwZ3tLvOyyG5k6K)
 
 ## Miscellaneous
 * [fast way to calculate cosine similarity](https://stackoverflow.com/questions/17627219/whats-the-fastest-way-in-python-to-calculate-cosine-similarity-given-sparse-mat)
