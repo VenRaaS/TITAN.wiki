@@ -7,7 +7,7 @@
 * [Perceptrons](#perceptrons---the-most-simple-neural-network)
 * [CNN](#cnn---convolutional-neural-networks)
   * [Image recognition - tradition vs. deep learning](#image-recognition---tradition-vs-deep-learning)
-* [Search for similar images](#search-for-similar-images)
+* [Search similar images](#search-for-similar-images)
 ---
 ## Objective
 <img src="https://drive.google.com/uc?id=1789MWyOdNuVUyDlB5qjt5RJOrYBnh9DU" height="400" />
@@ -63,7 +63,7 @@
 ![](https://drive.google.com/uc?id=1L0QJsXPKXJUQgKIn3gVBicE9QIe6fpSv)
 [source](https://icml.cc/2016/tutorials/icml2016_tutorial_deep_residual_networks_kaiminghe.pdf)
 
-## Search for similar images
+## Search similar images
 ### [Keras Applications](https://keras.io/applications/) - Pre-trained models from ILSVRC's champions
 
 ### [Extract features with VGG166](https://keras.io/applications/#extract-features-with-vgg16)
