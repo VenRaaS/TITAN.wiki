@@ -1,13 +1,17 @@
 ## TOC
 * [Objective](#objective)
+Step Back Look the Big Picture
 * [ILSVRC](#imagenet-large-scale-visual-recognition-challenge-ilsvrc)
   * [The milestones you need to know](#the-9-deep-learning-papers-you-need-to-know-about)
   * [ILSVRC results](#ilsvrc-results)
   * [Startups from ILSVRC](#startups-from-ilsvrc)
   * [Where have we been? Where are we going?](#where-have-we-been-where-are-we-going)
+Deep Learning From Scratch
 * [Perceptrons](#perceptrons---the-most-simple-neural-network)
+Standing on the shoulders of giants
 * [CNN](#cnn---convolutional-neural-networks)
   * [Image recognition - tradition vs. deep learning](#image-recognition---tradition-vs-deep-learning)
+
 * [Search similar images](#search-similar-images)
 ---
 ## Objective
