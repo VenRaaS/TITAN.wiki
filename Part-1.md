@@ -3,6 +3,7 @@
 * [ILSVRC](#imagenet-large-scale-visual-recognition-challenge-ilsvrc)
   * [The milestones you need to know](#the-9-deep-learning-papers-you-need-to-know-about)
   * [ILSVRC results](#ilsvrc-results)
+  * [Startups from ILSVRC](#startups-from-ilsvrc)
   * [Where have we been? Where are we going?](#where-have-we-been-where-are-we-going)
 * [Perceptrons](#perceptrons---the-most-simple-neural-network)
 * [CNN](#cnn---convolutional-neural-networks)
