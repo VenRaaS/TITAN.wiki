@@ -15,6 +15,7 @@
 * [Deep	Residual Networks, Kaiming He](https://icml.cc/2016/tutorials/icml2016_tutorial_deep_residual_networks_kaiminghe.pdf)
 * [The 9 Deep Learning Papers You Need To Know About](https://adeshpande3.github.io/The-9-Deep-Learning-Papers-You-Need-To-Know-About.html)
 * [Must-read Path-breaking Papers About Image Classification](https://blog.paralleldots.com/data-science/must-read-path-breaking-papers-about-image-classification/)
+* [Convolutional Neural Networks in Python with Keras](https://www.datacamp.com/community/tutorials/convolutional-neural-networks-python)
 
 ## General
 * [YouTube - 李宏毅ML](https://www.youtube.com/channel/UC2ggjtuuWvxrHHHiaDH1dlQ/playlists)
