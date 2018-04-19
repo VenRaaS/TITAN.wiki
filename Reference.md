@@ -7,6 +7,9 @@
 * [Object Recognition for Dummies Part 3](https://lilianweng.github.io/lil-log/2017/12/31/object-recognition-for-dummies-part-3.html)
 * [object detection 技術演進](http://www.itread01.com/articles/1493912290.html)
 
+## Autoencoder
+* [Building Autoencoders in Keras](https://blog.keras.io/building-autoencoders-in-keras.html)
+
 ## CNN
 * [Day 10：CNN 應用 找出相似的照片](https://ithelp.ithome.com.tw/articles/10192389)
 * [ML Lecture 10: Convolutional Neural Network, 李宏毅](https://youtu.be/FrKWiRv254g)
