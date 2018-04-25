@@ -9,6 +9,7 @@
 
 ## Autoencoder
 * [Building Autoencoders in Keras](https://blog.keras.io/building-autoencoders-in-keras.html)
+* [Implementing Autoencoders in Keras: Tutorial](https://www.datacamp.com/community/tutorials/autoencoder-keras-tutorial)
 
 ## CNN
 * [Day 10：CNN 應用 找出相似的照片](https://ithelp.ithome.com.tw/articles/10192389)
