@@ -24,9 +24,10 @@
 ## General
 * [YouTube - 李宏毅ML](https://www.youtube.com/channel/UC2ggjtuuWvxrHHHiaDH1dlQ/playlists)
   * [courses_ML17](http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML17.html)
+* [Keras examples](https://github.com/keras-team/keras/tree/master/examples)
 * [以100張圖理解 Neural Network](https://ithelp.ithome.com.tw/users/20001976/ironman/1395)
 * [CS231n - Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/syllabus.html)
-* [Optimization: Stochastic Gradient Descent](http://cs231n.github.io/optimization-1/)
+  * [Optimization: Stochastic Gradient Descent](http://cs231n.github.io/optimization-1/)
 * [Deep Learning](https://leonardoaraujosantos.gitbooks.io/artificial-inteligence/content/deep_learning.html)
 * [Machine learning, Andrew Ng](https://www.youtube.com/playlist?list=PLZ9qNFMHZ-A4rycgrgOYma6zxF4BZGGPW)
 * [Deep Learning, Andrew Ng](https://www.youtube.com/playlist?list=PLBAGcD3siRDguyYYzhVwZ3tLvOyyG5k6K)
