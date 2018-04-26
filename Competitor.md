@@ -6,3 +6,9 @@
 * [Amazon](https://youtu.be/_2SxqR7_x4w), by @robinsu
 
 * [京东拍照搜寻 App](https://youtu.be/a3A0SWUxyEs), by @robinsu
+
+* Pintest Photo Search 
+
+  * [Mac Air](https://youtu.be/pGw6ZFS8iD8)
+
+  * [发泡锭](https://youtu.be/s2Dyy1sG82A)
