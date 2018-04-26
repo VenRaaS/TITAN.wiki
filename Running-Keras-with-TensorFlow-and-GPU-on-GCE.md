@@ -7,6 +7,7 @@
 ![](https://drive.google.com/uc?id=1kEq_5gtXPSgw8ykdVMszp31MfXbHrLHw)
 
 ## Install [Miniconda](https://conda.io/miniconda.html)
+* [Getting started with conda](https://conda.io/docs/user-guide/getting-started.html#)
 
 ## Jupyter notebook
 ### Host [jupyter notebook](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html) on public IP
