@@ -7,7 +7,7 @@
 
 * [京东拍照搜寻 App](https://youtu.be/a3A0SWUxyEs), by @robinsu
 
-* Pintest Photo Search 
+* Pintest Photo Search, by @robinsu
 
   * [Mac Air](https://youtu.be/pGw6ZFS8iD8)
 
