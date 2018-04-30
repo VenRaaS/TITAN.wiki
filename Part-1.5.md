@@ -6,11 +6,11 @@
 * A framework which is able to **continue optimize image search** (finding similar images) result.
 * A method to balance the trade-off regarding speed and accuracy.
 
-## Autoencoder (how)
+## Autoencoder - a self-supervised technique. (how)
 ### Overview
 ![](https://drive.google.com/uc?id=1wubKIgbB3w4OekG7kM6JMD6k5kWzCA9B)
 [source](https://blog.keras.io/building-autoencoders-in-keras.html)
-* `Autoencoding` is a data compression algorithm where the compression and decompression functions are 1) data-specific, 2) lossy, and 3) learned automatically from examples rather than engineered by a human. Additionally, in almost all contexts where the term "autoencoder" is used, the compression and decompression functions are implemented with neural networks
+* `Autoencoding` is a data compression algorithm where the compression and decompression functions learned automatically from examples. The compression and decompression functions are implemented with neural networks.
 
 # Go deeper
 ![](https://drive.google.com/uc?id=1b77SqEFCZw2TSJBoSFm9TFiEIgKux2iu)
