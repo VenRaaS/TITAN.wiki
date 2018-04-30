@@ -4,5 +4,6 @@
 
 ## Objective 
 * A framework which is able to continue optimize image search (finding similar images) result.
+* A method to balance the trade-off regarding speed and accuracy.
 
 ## Autoencoder (How)
