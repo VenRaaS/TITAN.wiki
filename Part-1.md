@@ -67,6 +67,7 @@
 
 ### Demo
 * [cnn_mnist.ipynb](https://github.com/VenRaaS/TITAN/blob/master/tutorial/cnn_mnist.ipynb)
+* [cnn_mnist.ipynb](https://colab.research.google.com/drive/1rPo0kUaOT8ljLvvGWRPmUhvV_IW7aabD)
 
 ### Image recognition - tradition vs. deep learning
 ![](https://drive.google.com/uc?id=1L0QJsXPKXJUQgKIn3gVBicE9QIe6fpSv)
