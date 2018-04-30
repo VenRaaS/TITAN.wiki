@@ -14,6 +14,7 @@
 
 ### Demo
 * [autoencoder_nn_mnist](https://github.com/VenRaaS/TITAN/blob/master/tutorial/autoencoder_nn_mnist.ipynb)
+* [autoencoder_nn_mnist](https://colab.research.google.com/drive/1NY_Z9BQObnReH8-5qe4PbZHBz_cMHfUT)
 
 ### Go deeper
 ![](https://drive.google.com/uc?id=1b77SqEFCZw2TSJBoSFm9TFiEIgKux2iu)
