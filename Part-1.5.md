@@ -1,7 +1,9 @@
 ## TOC
 
 ---
-## Problem
+## Problem (Why)
+* df
 
-## Objective
+## Objective (What)
 
+## Autoencoder (How)
