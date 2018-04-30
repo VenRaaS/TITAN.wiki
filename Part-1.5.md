@@ -7,3 +7,5 @@
 * A method to balance the trade-off regarding speed and accuracy.
 
 ## Autoencoder (how)
+![](https://drive.google.com/uc?id=1b77SqEFCZw2TSJBoSFm9TFiEIgKux2iu)
+* [source](http://speech.ee.ntu.edu.tw/~tlkagk/courses/ML_2017/Lecture/auto.pdf)
