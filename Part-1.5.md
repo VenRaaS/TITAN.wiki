@@ -3,5 +3,6 @@
 * How to customize the **size of feature vector (bottleneck features)** in order to **balance search speed and accuracy**?
 
 ## Objective 
+* A framework which is able to continue optimize image search (finding similar images) result.
 
 ## Autoencoder (How)
