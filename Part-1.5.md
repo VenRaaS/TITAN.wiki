@@ -6,7 +6,7 @@
 * A framework which is able to **continue optimize image search** (finding similar images) result.
 * A method to balance the trade-off regarding speed and accuracy.
 
-## Autoencoder - a self-supervised technique. (how)
+## Autoencoder - a self-supervised structure learning technique. (how)
 ### Overview
 ![](https://drive.google.com/uc?id=1wubKIgbB3w4OekG7kM6JMD6k5kWzCA9B)
 [source](https://blog.keras.io/building-autoencoders-in-keras.html)
