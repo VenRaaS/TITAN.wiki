@@ -1,6 +1,6 @@
-## Problem with applying pre-train models in  (what & why)
-* unable to optimize the NN structure and parameters based on image search (similarity) problem.
-
+## Problem of applying pre-train models in image similarity (what & why)
+* how to optimize the NN structure and parameters based on **image similarity problem**?
+* how to customize feature 
 
 ## Objective 
 
