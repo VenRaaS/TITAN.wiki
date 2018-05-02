@@ -21,6 +21,8 @@
 
 [source](http://karpathy.github.io/2014/09/02/what-i-learned-from-competing-against-a-convnet-on-imagenet/)
 
+* [imagenet 1000 classes](https://gist.github.com/yrevar/942d3a0ac09ec9e5eb3a)
+
 ![](https://drive.google.com/uc?id=1BVc3RG5WPNX-3iNp7FLdVFTxia2Jx4lV)
 
 [source](https://icml.cc/2016/tutorials/icml2016_tutorial_deep_residual_networks_kaiminghe.pdf)
