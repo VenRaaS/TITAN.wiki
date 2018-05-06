@@ -6,6 +6,8 @@
 ## Overview
 ![](https://drive.google.com/uc?id=1kEq_5gtXPSgw8ykdVMszp31MfXbHrLHw)
 
+## [Install GPU drivers - CUDA](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
+
 ## Install [Miniconda](https://conda.io/miniconda.html)
 * [Getting started with conda](https://conda.io/docs/user-guide/getting-started.html#)
 
@@ -19,8 +21,6 @@ c.NotebookApp.open_browser = False
 
 ### start notebook  
   `jupyter notebook`
-
-## [Install GPU drivers - CUDA](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
 
 ## Reference
 * [Conda general commands](https://conda.io/docs/commands.html#conda-general-commands)
