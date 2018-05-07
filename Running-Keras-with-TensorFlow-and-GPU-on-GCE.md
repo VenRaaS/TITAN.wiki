@@ -7,6 +7,7 @@
 ![](https://drive.google.com/uc?id=1kEq_5gtXPSgw8ykdVMszp31MfXbHrLHw)
 
 ## [Install GPU drivers - CUDA](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
+* [cuda 8](https://developer.nvidia.com/cuda-toolkit-archive)
 
 ## Install [Miniconda](https://conda.io/miniconda.html)
 * [Getting started with conda](https://conda.io/docs/user-guide/getting-started.html#)
