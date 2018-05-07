@@ -9,7 +9,7 @@
 ## [Install GPU drivers - CUDA](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
 * [Previous releases of the CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit-archive)
 
-## Install python 3.6
+## [Install python 3.6, ubuntu](https://askubuntu.com/questions/865554/how-do-i-install-python-3-6-using-apt-get)
 ```
 sudo add-apt-repository ppa:deadsnakes/ppa
 sudo apt-get update
