@@ -9,6 +9,13 @@
 ## [Install GPU drivers - CUDA](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
 * [Previous releases of the CUDA Toolkit](https://developer.nvidia.com/cuda-toolkit-archive)
 
+## Install python 3.6
+```
+sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt-get update
+sudo apt-get install python3.6
+```
+
 ## Install [Miniconda](https://conda.io/miniconda.html)
 * [Getting started with conda](https://conda.io/docs/user-guide/getting-started.html#)
 
