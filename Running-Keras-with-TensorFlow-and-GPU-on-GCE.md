@@ -12,6 +12,12 @@
 ## Install [Miniconda](https://conda.io/miniconda.html)
 * [Getting started with conda](https://conda.io/docs/user-guide/getting-started.html#)
 
+## [Install keras-gpu](https://anaconda.org/anaconda/keras-gpu)
+* Run keras on GPU
+```
+conda install keras-gpu
+```
+
 ## Jupyter notebook
 ### Host [jupyter notebook](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html) on public IP
 Add the following commands in `.jupyter/jupyter_notebook_config.py`
