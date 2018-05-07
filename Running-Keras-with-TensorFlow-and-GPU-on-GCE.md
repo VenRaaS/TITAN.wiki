@@ -21,7 +21,7 @@ sudo apt-get install python3.6
 * [Getting started with conda](https://conda.io/docs/user-guide/getting-started.html#)
 
 ## [Install keras-gpu](https://anaconda.org/anaconda/keras-gpu)
-* Run keras on GPU
+* able to run keras on GPU
 ```
 conda install keras-gpu
 ```
