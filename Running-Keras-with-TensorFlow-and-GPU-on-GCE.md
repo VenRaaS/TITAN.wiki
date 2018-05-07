@@ -25,6 +25,11 @@ sudo apt-get install python3.6
 ```
 conda install keras-gpu
 ```
+* verify
+```
+import keras
+keras.backend.tensorflow_backend._get_available_gpus()
+```
 
 ## Jupyter notebook
 ### Host [jupyter notebook](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html) on public IP
