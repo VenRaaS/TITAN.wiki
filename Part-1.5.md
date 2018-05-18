@@ -12,10 +12,13 @@
 [source](https://blog.keras.io/building-autoencoders-in-keras.html)
 * `Autoencoding` is a data compression algorithm where the compression and decompression functions learned automatically from examples. The compression and decompression functions are implemented with neural networks.
 
-### Demo
+#### Demo
 * [autoencoder_nn_mnist](https://github.com/VenRaaS/TITAN/blob/master/tutorial/autoencoder_nn_mnist.ipynb)
 * [autoencoder_nn_mnist](https://colab.research.google.com/drive/1NY_Z9BQObnReH8-5qe4PbZHBz_cMHfUT)
 
 ### Go deeper
 ![](https://drive.google.com/uc?id=1b77SqEFCZw2TSJBoSFm9TFiEIgKux2iu)
 [source](http://speech.ee.ntu.edu.tw/~tlkagk/courses/ML_2017/Lecture/auto.pdf)
+
+#### Demo
+* [reconstruction of distorted image](https://github.com/VenRaaS/TITAN/blob/master/tutorial/autoencoder_cnn_mnist-augmentation.ipynb)
