@@ -31,7 +31,7 @@ import keras
 keras.backend.tensorflow_backend._get_available_gpus()
 ```
 
-## Jupyter notebook
+## [Jupyter notebook](http://jupyter-notebook.readthedocs.io/en/stable/notebook.html)
 ### [Host jupyter notebook on public IP](http://jupyter-notebook.readthedocs.io/en/stable/public_server.html#running-a-public-notebook-server)
 * create a config file for the notebook
 ```
