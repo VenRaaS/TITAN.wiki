@@ -22,7 +22,7 @@
 * [Must-read Path-breaking Papers About Image Classification](https://blog.paralleldots.com/data-science/must-read-path-breaking-papers-about-image-classification/)
 * [Convolutional Neural Networks in Python with Keras](https://www.datacamp.com/community/tutorials/convolutional-neural-networks-python)
 
-## [Image Captioning]
+## Image Captioning
 * [Photo Caption Generator from Scratch](https://machinelearningmastery.com/develop-a-deep-learning-caption-generation-model-in-python/)
 
 ## General
