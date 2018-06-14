@@ -38,6 +38,7 @@
 
 ## Framework
 * [A scalable Keras + deep learning REST API](https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/)
+* [Upload a file with jQuery](https://stackoverflow.com/questions/166221/how-can-i-upload-files-asynchronously#answer-25195443)
 
 ## Miscellaneous
 * [fast way to calculate cosine similarity](https://stackoverflow.com/questions/17627219/whats-the-fastest-way-in-python-to-calculate-cosine-similarity-given-sparse-mat)
