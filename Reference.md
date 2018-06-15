@@ -42,6 +42,7 @@
 
 ## Miscellaneous
 * [Rotate image correctly according EXIF's Orientation flag](https://medium.com/@giovanni_cortes/rotate-image-in-django-when-saved-in-a-model-8fd98aac8f2a)
+  * [JPEG Rotation and EXIF Orientation](https://www.impulseadventure.com/photo/exif-orientation.html)
 * [fast way to calculate cosine similarity](https://stackoverflow.com/questions/17627219/whats-the-fastest-way-in-python-to-calculate-cosine-similarity-given-sparse-mat)
 * [Intro to Recommender Systems: Collaborative Filtering](http://blog.ethanrosenthal.com/2015/11/02/intro-to-collaborative-filtering/#Collaborative-filtering)
 * [The Modern History of Object Recognition](https://medium.com/@nikasa1889/the-modern-history-of-object-recognition-infographic-aea18517c318)
