@@ -6,7 +6,7 @@
 * [cs231n - Detection and Segmentation](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture11.pdf)
 * [Object Recognition for Dummies Part 3](https://lilianweng.github.io/lil-log/2017/12/31/object-recognition-for-dummies-part-3.html)
 * [object detection 技術演進](http://www.itread01.com/articles/1493912290.html)
-* [YOLO Algorithm](https://www.coursera.org/lecture/convolutional-neural-networks/yolo-algorithm-fF3O0)
+* [coursera - YOLO Algorithm](https://www.coursera.org/lecture/convolutional-neural-networks/yolo-algorithm-fF3O0)
 * [Open Images Dataset V4](https://storage.googleapis.com/openimages/web/index.html)
 
 ## Autoencoder
