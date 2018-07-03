@@ -30,7 +30,6 @@
 ## General
 * [YouTube - 李宏毅ML](https://www.youtube.com/channel/UC2ggjtuuWvxrHHHiaDH1dlQ/playlists)
   * [courses_ML17](http://speech.ee.ntu.edu.tw/~tlkagk/courses_ML17.html)
-* [Keras examples](https://github.com/keras-team/keras/tree/master/examples)
 * [以100張圖理解 Neural Network](https://ithelp.ithome.com.tw/users/20001976/ironman/1395)
 * [CS231n - Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/syllabus.html)
   * [Optimization: Stochastic Gradient Descent](http://cs231n.github.io/optimization-1/)
@@ -39,6 +38,8 @@
 * [Deep Learning, Andrew Ng](https://www.youtube.com/playlist?list=PLBAGcD3siRDguyYYzhVwZ3tLvOyyG5k6K)
 
 ## Framework
+* [Keras examples](https://github.com/keras-team/keras/tree/master/examples)]
+* [Image Augmentation for Deep Learning With Keras](https://machinelearningmastery.com/image-augmentation-deep-learning-keras/)
 * [A scalable Keras + deep learning REST API](https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/)
 * [Upload a file with jQuery](https://stackoverflow.com/questions/166221/how-can-i-upload-files-asynchronously#answer-25195443)
 
