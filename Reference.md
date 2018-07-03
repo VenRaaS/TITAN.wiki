@@ -38,7 +38,7 @@
 * [Deep Learning, Andrew Ng](https://www.youtube.com/playlist?list=PLBAGcD3siRDguyYYzhVwZ3tLvOyyG5k6K)
 
 ## Framework
-* [Keras examples](https://github.com/keras-team/keras/tree/master/examples)]
+* [Keras examples](https://github.com/keras-team/keras/tree/master/examples)
 * [Image Augmentation for Deep Learning With Keras](https://machinelearningmastery.com/image-augmentation-deep-learning-keras/)
 * [A scalable Keras + deep learning REST API](https://www.pyimagesearch.com/2018/01/29/scalable-keras-deep-learning-rest-api/)
 * [Upload a file with jQuery](https://stackoverflow.com/questions/166221/how-can-i-upload-files-asynchronously#answer-25195443)
