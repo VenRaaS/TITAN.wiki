@@ -48,5 +48,6 @@ c.NotebookApp.open_browser = False
   `jupyter notebook`
 
 ## Reference
+* [GCP - Installing GPU drivers](https://cloud.google.com/compute/docs/gpus/add-gpus#install-gpu-driver)
 * [Conda general commands](https://conda.io/docs/commands.html#conda-general-commands)
 * [Python Numpy Tutorial](http://cs231n.github.io/python-numpy-tutorial/)
