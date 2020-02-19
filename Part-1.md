@@ -14,7 +14,7 @@
   * [Search similar images](#search-similar-images)
 ---
 ## Objective
-<img src="https://drive.google.com/uc?id=1789MWyOdNuVUyDlB5qjt5RJOrYBnh9DU" height="400" />
+<img src="https://storage.googleapis.com/venraas-github/img/titan_v2.PNG" height="400" />
 
 ## [Imagenet Large Scale Visual Recognition Challenge (ILSVRC)](http://www.image-net.org/challenges/LSVRC/)
 ![](http://karpathy.github.io/assets/cnntsne.jpeg)
