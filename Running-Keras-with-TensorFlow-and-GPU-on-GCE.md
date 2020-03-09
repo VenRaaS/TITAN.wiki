@@ -22,6 +22,7 @@ sudo apt-get install python3.6
 
 ### install packages
 ```
+conda install django==1.11.10
 conda install -c conda-forge djangorestframework
 conda install opencv
 conda install scikit-image
