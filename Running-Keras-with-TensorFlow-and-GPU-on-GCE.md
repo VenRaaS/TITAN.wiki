@@ -17,7 +17,9 @@ sudo apt-get update
 sudo apt-get install python3.6
 ```
 
-## Install [Miniconda](https://conda.io/miniconda.html)
+## [Miniconda](https://conda.io/miniconda.html)
+* [Download](https://docs.conda.io/en/latest/miniconda.html#linux-installers)
+* [Install](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html#)
 * [Getting started with conda](https://conda.io/docs/user-guide/getting-started.html#)
 
 ### install packages
