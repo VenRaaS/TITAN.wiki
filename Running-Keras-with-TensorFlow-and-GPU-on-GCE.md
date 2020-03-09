@@ -17,34 +17,6 @@ sudo apt-get update
 sudo apt-get install python3.6
 ```
 
-## [Miniconda](https://conda.io/miniconda.html)
-* [Download](https://docs.conda.io/en/latest/miniconda.html#linux-installers)
-* [Install](https://conda.io/projects/conda/en/latest/user-guide/install/linux.html#)
-* [Getting started with conda](https://conda.io/docs/user-guide/getting-started.html#)
-
-### install packages
-```
-conda install django==1.11.10
-conda install -c conda-forge djangorestframework
-conda install keras
-conda install numpy
-conda install opencv
-conda install scikit-image
-conda install elasticsearch==5.4
-conda install elasticsearch-dsl==5.3
-```
-
-## [Install keras-gpu](https://anaconda.org/anaconda/keras-gpu)
-* able to run keras on GPU
-```
-conda install keras-gpu
-```
-* verify
-```
-import keras
-keras.backend.tensorflow_backend._get_available_gpus()
-```
-
 ## [Jupyter notebook](http://jupyter-notebook.readthedocs.io/en/stable/notebook.html)
 ### [Host jupyter notebook on public IP](http://jupyter-notebook.readthedocs.io/en/stable/public_server.html#running-a-public-notebook-server)
 * create a config file for the notebook
