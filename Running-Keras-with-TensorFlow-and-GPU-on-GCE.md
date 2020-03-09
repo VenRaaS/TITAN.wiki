@@ -23,6 +23,7 @@ sudo apt-get install python3.6
 ### install packages
 ```
 conda install -c conda-forge djangorestframework
+conda install opencv
 ```
   
 
