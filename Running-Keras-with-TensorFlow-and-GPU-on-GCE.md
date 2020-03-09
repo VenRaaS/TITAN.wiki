@@ -24,8 +24,8 @@ sudo apt-get install python3.6
 ```
 conda install -c conda-forge djangorestframework
 conda install opencv
+conda install scikit-image
 ```
-  
 
 ## [Install keras-gpu](https://anaconda.org/anaconda/keras-gpu)
 * able to run keras on GPU
