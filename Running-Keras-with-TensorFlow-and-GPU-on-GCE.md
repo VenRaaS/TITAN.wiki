@@ -26,6 +26,7 @@ sudo apt-get install python3.6
 ```
 conda install django==1.11.10
 conda install -c conda-forge djangorestframework
+conda install numpy
 conda install opencv
 conda install scikit-image
 conda install elasticsearch==5.4
