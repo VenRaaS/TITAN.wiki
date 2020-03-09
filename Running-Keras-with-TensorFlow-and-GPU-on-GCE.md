@@ -25,6 +25,7 @@ sudo apt-get install python3.6
 conda install -c conda-forge djangorestframework
 conda install opencv
 conda install scikit-image
+conda install  elasticsearch==5.4
 ```
 
 ## [Install keras-gpu](https://anaconda.org/anaconda/keras-gpu)
