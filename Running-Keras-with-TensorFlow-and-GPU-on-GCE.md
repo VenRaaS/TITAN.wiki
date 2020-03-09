@@ -20,6 +20,12 @@ sudo apt-get install python3.6
 ## Install [Miniconda](https://conda.io/miniconda.html)
 * [Getting started with conda](https://conda.io/docs/user-guide/getting-started.html#)
 
+### install packages
+```
+conda install -c conda-forge djangorestframework
+```
+  
+
 ## [Install keras-gpu](https://anaconda.org/anaconda/keras-gpu)
 * able to run keras on GPU
 ```
